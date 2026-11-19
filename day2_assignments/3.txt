@@ -1,0 +1,15 @@
+students_passed=0
+students_failed=0
+grades=[40,70,35,85,95]
+for grade in grades:
+    if grade >=90:
+      print("Excellent")
+      students_passed+=1
+    elif grade in range(50,90):
+      print ("Passed")
+      students_passed+=1
+    else:
+      print("Failed")
+      students_failed+=1
+print(f"the number of students passed={students_passed}\n")
+print(f"the number of students failed={students_failed}")

@@ -1,0 +1,20 @@
+#point one
+student_names=['Ahmed','Mohamed','Saleh','Othman']
+
+#point two
+student_names.append('Taha')
+student_names.remove('Ahmed')
+student_names.insert(0,'Mostafa')
+print(student_names)
+
+#another answer for point two
+student_names.append('Taha')
+student_names[0]='Mostafa'
+print(student_names)
+
+#point three
+student_names.pop(1)
+
+#point four
+student_names.sort()
+print(student_names)

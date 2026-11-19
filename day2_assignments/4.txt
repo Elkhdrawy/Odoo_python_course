@@ -1,0 +1,7 @@
+append() adds an item at the end of a list, while insert() adds an item at a specific position.
+-------------------------------
+Python excludes the stop value in range() to make indexing and iteration easier.
+------------------------------
+if / elif executes only the first true condition, while separate if statements can execute multiple blocks if multiple conditions are true.
+--------------------------------
+Python raises an IndexError.

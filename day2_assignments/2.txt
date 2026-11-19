@@ -1,0 +1,14 @@
+grades=[50,60,70,80,90]
+for grade in grades:
+    print(f"Grade number{grades.index(grade)+1} is ={grade}")
+print()
+#------------
+print(f"Minimum is ={min(grades)}")
+
+print(f"Maximum is ={max(grades)}")
+
+print(f"Average is ={sum(grades)/len(grades)}\n")
+#-----------
+boosted_scores=[grade+5 for grade in grades]
+#-----------
+print(f"Boosted Scores for first 3 gradess={boosted_scores[:3]}")
