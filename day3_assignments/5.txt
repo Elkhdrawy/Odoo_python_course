@@ -1,0 +1,10 @@
+def calculate_average(grades):
+    return sum(grades)/len(grades)
+
+def classify_grade(score):
+    if score in range(90,101):
+        return "Excellent"
+    elif score in range(50,90):
+        return "Pass"
+    else:
+        return "Fail"

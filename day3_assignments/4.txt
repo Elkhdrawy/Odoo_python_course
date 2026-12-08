@@ -1,0 +1,13 @@
+print("Enter customer age for ticket price or enter 'quit' for quit")
+while True:
+    ages=input()
+    if ages.lower()=='quit':
+        break
+    elif int(ages) in range(1,3):
+        print("The ticket is free")
+    elif int(ages) in range(3,13):
+        print("The ticket price= 10 $")
+    elif int(ages)>=13:
+        print("The ticket price= 15 $")
+    else:
+        print("please enter a valid age")

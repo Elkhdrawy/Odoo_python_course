@@ -1,0 +1,6 @@
+student={"name":"Ahmed","age":20,"grade":"A"}
+student["points"]=0
+student["points"]+=10
+del student["age"]
+for key,value in student.items():
+    print(key,value)

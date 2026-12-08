@@ -1,0 +1,9 @@
+pizza_toppings=["a","b","c"]
+while True:
+    topping=input("please input valid pizza topping: ")
+    if topping.lower() =="quit":
+        break
+    elif topping.lower() in pizza_toppings:
+        print("Adding TOPPING")
+    else:
+	    print("not valid entry")

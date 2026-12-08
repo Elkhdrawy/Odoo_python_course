@@ -1,0 +1,8 @@
+people={"Ahmed":"c++","Omar":"python","Mona":"pascal","Mohamed":"python"}
+
+for name in people.keys():
+    print(name)
+print('-'*10)
+
+for language in sorted(set(people.values())):
+    print(language)

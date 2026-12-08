@@ -1,0 +1,6 @@
+def build_student(name,age,**details):
+    details['name']=name
+    details['age']=age
+    return details
+print(build_student("ahmed", 25, city="Cairo", major="CS"))
+print(build_student("mona", 22, grade="Excellent"))
